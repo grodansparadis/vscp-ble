@@ -37,3 +37,6 @@ key.json
 .idea/
 *.swp
 doxygen/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscp-ble.pdf

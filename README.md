@@ -115,3 +115,10 @@ yet.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-ble.pdf](https://github.com/grodansparadis/vscp-ble/releases/download/docs-latest/vscp-ble.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
