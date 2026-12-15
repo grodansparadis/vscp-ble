@@ -57,10 +57,10 @@
 #define VSCP_BLE_VERSION_H
 
 #define VSCP_BLE_LIB_VERSION_YEAR  26
-#define VSCP_BLE_LIB_VERSION_MONTH 11
-#define VSCP_BLE_LIB_VERSION_PATCH 6
-#define VSCP_BLE_LIB_VERSION_STR   "26.11.6"
-#define VSCP_BLE_LIB_VERSION       0x1A0B0006UL
+#define VSCP_BLE_LIB_VERSION_MONTH 12
+#define VSCP_BLE_LIB_VERSION_PATCH 0
+#define VSCP_BLE_LIB_VERSION_STR   "26.12.0"
+#define VSCP_BLE_LIB_VERSION       0x1A0C0000UL
 
 // No casts so it also works in #if expressions
 #define VSCP_BLE_LIB_VERSION_CODE(year, month, patch) (((year) * 0x1000000UL) + ((month) * 0x10000UL) + (patch))
